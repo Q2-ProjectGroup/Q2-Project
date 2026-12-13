@@ -63,7 +63,6 @@ OBMC Website
         <p>We are a progressive pre-k to 12 co-educational school, offering a viable alternative to international schools. At OBMC, we blend tradition and innovation to prepare a child for life.</p>
         <p>Our mission is to transform our students into self-developing and productive individuals who can succeed, direct, and influence the future of an ever-changing world.</p>
         <p>Explore our programs and discover the vibrant community that makes OBMC a unique place for a child to grow and develop.</p>
-    <h3>Programs</h3>
     
     </div>
 
